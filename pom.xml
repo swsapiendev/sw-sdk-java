@@ -6,7 +6,7 @@
         <project.build.sourceEncoding>ISO-8859-1</project.build.sourceEncoding>
     </properties>
     <artifactId>SW-JAVA</artifactId>
-    <version>1.1.0.1</version>
+    <version>1.1.0.2</version>
     <packaging>jar</packaging>
     <scm>
         <url>https://github.com/swsapiendev/sw-sdk-java</url>
