@@ -27,7 +27,7 @@ Descargas el modulo mediante Maven:
         <dependency>
             <groupId>mx.com.sw.services</groupId>
             <artifactId>SW-JAVA</artifactId>
-            <version>1.1.0.1</version>
+            <version>1.1.0.2</version>
         </dependency>
 
 </dependencies>
@@ -36,7 +36,7 @@ Descargas el modulo mediante Maven:
 Descargar el modulo directamente de los siguientes links:
 
 * [Relase Github](https://github.com/swsapiendev/sw-sdk-java/releases)
-* [Maven](https://oss.sonatype.org/service/local/artifact/maven/redirect?r=releases&g=mx.com.sw.services&a=SW-JAVA&v=1.1.0.1&e=jar)
+* [Maven](https://oss.sonatype.org/service/local/artifact/maven/redirect?r=releases&g=mx.com.sw.services&a=SW-JAVA&v=1.1.0.2&e=jar)
 
 Así como instalar manualmente cada una de las dependencias:
 * [org.json](http://www.json.org/java)
